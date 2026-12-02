@@ -69,7 +69,7 @@ arduino-cli compile --fqbn esp32:esp32:esp32s3:CDCOnBoot=cdc -u -p COM9 pcat_pm2
 - สีระดับฝุ่นใช้เกณฑ์ PM2.5 ของกรมควบคุมมลพิษ
 - API: `GET /PM2.5/api/devices` และ `GET /PM2.5/api/history?dev=&hours=`
 
-ค่า environment ที่ต้องตั้ง: `MQTT_URL`, `MQTT_USERNAME`, `MQTT_PASSWORD`, `MQTT_PREFIX` (ค่าเริ่มต้น `PCAT_PM25`), `PGHOST`, `PGPORT`, `PGUSER`, `PGPASSWORD`, `PGDATABASE`, `PORT` (ค่าเริ่มต้น 3102)
+ค่า environment ที่ต้องตั้ง: `MQTT_URL`, `MQTT_USERNAME`, `MQTT_PASSWORD`, `MQTT_PREFIX` (ค่าเริ่มต้น `PCAT_PM25`), `PGHOST`, `PGPORT`, `PGUSER`, `PGPASSWORD`, `PGDATABASE`, `PORT` (ค่าเริ่มต้น 3102), `SWAP_PAIRS` (รหัสเครื่องคั่นด้วย `,` ที่ติดเซนเซอร์สลับกัน ระบบจะสลับขาเข้า/ขาออกตอนแสดงผล รวมถึงข้อมูลย้อนหลังด้วย)
 
 ```
 docker build -t pcat-pm25-web:1.0 pcat_pm25_web
